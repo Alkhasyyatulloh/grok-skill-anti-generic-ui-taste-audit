@@ -1,5 +1,10 @@
 # Anti Generic UI Taste Audit Skill for Grok
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+![Animated demo](demo.gif)
+
+
 An anti generic UI taste audit skill for Grok that audits AI-generated UI for generic patterns and prescribes specific taste fixes.
 
 This anti generic UI taste audit is for creators and builders who use Grok and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable anti generic UI taste audit workflow instead of improvising each time.
